@@ -2,4 +2,6 @@
 .gitignore
 Cargo.lock
 debug/
+main.mir
+
 
